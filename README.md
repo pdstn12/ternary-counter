@@ -2,7 +2,7 @@
 
 Fine-tuning a ternary LLM (weights in {−1, 0, +1}) normally needs a full-precision copy of every weight plus optimizer moments: about 16 bytes per weight, on the GPU. Here each weight keeps **one int8 counter** instead, and both the counters and the 2-bit weights **stay in system RAM**. The model is ternary before, during and after training.
 
-📄 **Paper:** *Fine-Tuning Ternary LLMs Without Master Weights: Sparse Threshold Updates with 1-Byte State* (Bacem Ben Hamed, 2026). PDF coming soon.
+📄 **Paper (PDF):** [Fine-Tuning Ternary LLMs Without Master Weights: Sparse Threshold Updates with 1-Byte State](paper/ternary_counter_paper.pdf) (Bacem Ben Hamed, 2026)
 
 ## How it works
 
