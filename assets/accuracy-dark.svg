@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 262" width="880" height="262" font-family="system-ui,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" role="img">
+<title>Task score after fine-tuning, three benchmarks</title>
+<rect width="880" height="262" fill="#0d1117"/>
+<text x="172.0" y="87.5" font-size="13" fill="#efefef" text-anchor="end" font-weight="400">Before training</text>
+<text x="172.0" y="117.5" font-size="13" fill="#efefef" text-anchor="end" font-weight="600">Counter (ours)</text>
+<text x="172.0" y="147.5" font-size="13" fill="#efefef" text-anchor="end" font-weight="400">Stochastic rounding</text>
+<text x="172.0" y="177.5" font-size="13" fill="#efefef" text-anchor="end" font-weight="400">Low-Rank Ternary Adapt.</text>
+<text x="172.0" y="207.5" font-size="13" fill="#efefef" text-anchor="end" font-weight="400">QAT</text>
+<text x="172.0" y="237.5" font-size="13" fill="#efefef" text-anchor="end" font-weight="400">LoRA merged to ternary</text>
+<text x="184.0" y="24.0" font-size="13.5" fill="#efefef" text-anchor="start" font-weight="600">RTE, accuracy</text>
+<text x="184.0" y="43.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400">TriLM 560M</text>
+<line x1="184.0" y1="68.0" x2="184.0" y2="248.0" stroke="#2c3138" stroke-width="1" />
+<path d="M184.0 74h82.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-82.2z" fill="#6b6f76"/>
+<text x="277.2" y="87.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">51.3</text>
+<path d="M184.0 104h102.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-102.5z" fill="#338ced"/>
+<line x1="282.8" y1="113.0" x2="298.2" y2="113.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="282.8" y1="109.0" x2="282.8" y2="117.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="298.2" y1="109.0" x2="298.2" y2="117.0" stroke="#efefef" stroke-width="1.25" />
+<text x="305.2" y="117.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="600">63.4</text>
+<path d="M184.0 134h104.7a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-104.7z" fill="#6b6f76"/>
+<line x1="287.2" y1="143.0" x2="298.2" y2="143.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="287.2" y1="139.0" x2="287.2" y2="147.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="298.2" y1="139.0" x2="298.2" y2="147.0" stroke="#efefef" stroke-width="1.25" />
+<text x="305.2" y="147.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">64.7</text>
+<path d="M184.0 164h98.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-98.6z" fill="#6b6f76"/>
+<line x1="276.9" y1="173.0" x2="296.4" y2="173.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="276.9" y1="169.0" x2="276.9" y2="177.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="296.4" y1="169.0" x2="296.4" y2="177.0" stroke="#efefef" stroke-width="1.25" />
+<text x="303.4" y="177.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">61.1</text>
+<path d="M184.0 194h81.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-81.3z" fill="#6b6f76"/>
+<line x1="266.8" y1="203.0" x2="271.9" y2="203.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="266.8" y1="199.0" x2="266.8" y2="207.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="271.9" y1="199.0" x2="271.9" y2="207.0" stroke="#efefef" stroke-width="1.25" />
+<text x="278.9" y="207.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">50.8</text>
+<path d="M184.0 224h82.2a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-82.2z" fill="#6b6f76"/>
+<text x="277.2" y="237.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">51.3</text>
+<text x="418.0" y="24.0" font-size="13.5" fill="#efefef" text-anchor="start" font-weight="600">AG News, accuracy</text>
+<text x="418.0" y="43.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400">TriLM 560M</text>
+<line x1="418.0" y1="68.0" x2="418.0" y2="248.0" stroke="#2c3138" stroke-width="1" />
+<path d="M418.0 74h43.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-43.0z" fill="#6b6f76"/>
+<text x="472.0" y="87.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">28.0</text>
+<path d="M418.0 104h143.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-143.3z" fill="#338ced"/>
+<line x1="563.8" y1="113.0" x2="566.8" y2="113.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="563.8" y1="109.0" x2="563.8" y2="117.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="566.8" y1="109.0" x2="566.8" y2="117.0" stroke="#efefef" stroke-width="1.25" />
+<text x="573.8" y="117.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="600">87.7</text>
+<path d="M418.0 134h141.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-141.3z" fill="#6b6f76"/>
+<line x1="561.6" y1="143.0" x2="565.0" y2="143.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="561.6" y1="139.0" x2="561.6" y2="147.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="565.0" y1="139.0" x2="565.0" y2="147.0" stroke="#efefef" stroke-width="1.25" />
+<text x="572.0" y="147.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">86.5</text>
+<text x="426.0" y="177.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400">not run</text>
+<path d="M418.0 194h137.6a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-137.6z" fill="#6b6f76"/>
+<line x1="558.1" y1="203.0" x2="561.1" y2="203.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="558.1" y1="199.0" x2="558.1" y2="207.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="561.1" y1="199.0" x2="561.1" y2="207.0" stroke="#efefef" stroke-width="1.25" />
+<text x="568.1" y="207.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">84.3</text>
+<path d="M418.0 224h43.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-43.0z" fill="#6b6f76"/>
+<text x="472.0" y="237.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">28.0</text>
+<text x="652.0" y="24.0" font-size="13.5" fill="#efefef" text-anchor="start" font-weight="600">Tunisian sentiment, macro-F1</text>
+<text x="652.0" y="43.0" font-size="12" fill="#9c9c9c" text-anchor="start" font-weight="400">BitNet b1.58 2B</text>
+<line x1="652.0" y1="68.0" x2="652.0" y2="248.0" stroke="#2c3138" stroke-width="1" />
+<path d="M652.0 74h41.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-41.0z" fill="#6b6f76"/>
+<text x="704.0" y="87.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">26.8</text>
+<path d="M652.0 104h117.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-117.3z" fill="#338ced"/>
+<line x1="771.4" y1="113.0" x2="775.1" y2="113.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="771.4" y1="109.0" x2="771.4" y2="117.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="775.1" y1="109.0" x2="775.1" y2="117.0" stroke="#efefef" stroke-width="1.25" />
+<text x="782.1" y="117.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="600">72.2</text>
+<path d="M652.0 134h118.3a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-118.3z" fill="#6b6f76"/>
+<line x1="772.5" y1="143.0" x2="776.2" y2="143.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="772.5" y1="139.0" x2="772.5" y2="147.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="776.2" y1="139.0" x2="776.2" y2="147.0" stroke="#efefef" stroke-width="1.25" />
+<text x="783.2" y="147.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">72.8</text>
+<path d="M652.0 164h118.5a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-118.5z" fill="#6b6f76"/>
+<line x1="770.6" y1="173.0" x2="778.3" y2="173.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="770.6" y1="169.0" x2="770.6" y2="177.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="778.3" y1="169.0" x2="778.3" y2="177.0" stroke="#efefef" stroke-width="1.25" />
+<text x="785.3" y="177.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">72.9</text>
+<path d="M652.0 194h99.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-99.0z" fill="#6b6f76"/>
+<line x1="750.3" y1="203.0" x2="759.7" y2="203.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="750.3" y1="199.0" x2="750.3" y2="207.0" stroke="#efefef" stroke-width="1.25" />
+<line x1="759.7" y1="199.0" x2="759.7" y2="207.0" stroke="#efefef" stroke-width="1.25" />
+<text x="766.7" y="207.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">61.3</text>
+<path d="M652.0 224h41.0a4 4 0 0 1 4 4v10a4 4 0 0 1 -4 4h-41.0z" fill="#6b6f76"/>
+<text x="704.0" y="237.5" font-size="12.5" fill="#efefef" text-anchor="start" font-weight="400">26.8</text>
+</svg>

@@ -5,3 +5,7 @@ runs/
 *.npz
 *.pt
 .ipynb_checkpoints/
+llama.cpp/
+models/
+wiki.txt
+data_toolace_*.pkl

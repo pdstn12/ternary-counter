@@ -1,10 +1,8 @@
 torch>=2.3
-transformers>=4.51
+transformers>=4.56
 datasets>=3.0
 accelerate
-psutil
 numpy
 huggingface_hub
-# 9B (Bonsai) only:
-# flash-linear-attention   (optional, faster gated delta-net kernel)
-# gguf                     (from llama.cpp/gguf-py, for reading/writing GGUF)
+# train_bonsai.py also needs gguf-py from PrismML's llama.cpp fork (see its header)
+# research/ also uses: psutil, evalplus, bitsandbytes, flash-linear-attention, matplotlib

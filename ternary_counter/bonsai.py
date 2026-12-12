@@ -122,7 +122,7 @@ class TLinear(nn.Module):
         return TernFn.apply(x, self.anchor, self)
 
     @torch.no_grad()
-    def vote(self, gW):                          # identical to the counter rule of bitnet_cpu_finetune.py
+    def vote(self, gW):                          # same rule as ram_counter.counter_step
         hp = self.hp
         s = -hp['vote'] * gW / gW.pow(2).mean().sqrt().clamp(min=1e-30)
         cf = self.counter.float()
